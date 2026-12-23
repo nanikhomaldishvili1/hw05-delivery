@@ -3,7 +3,7 @@ text
 Order: 45 GEL | Distance: 7 Km
 Delivery Fee: 7 GEL | Total to pay: 52 GEL
 
-2) Small order, Im Member  (orderTotal = 30, distanceKm = 7, isMember = true)
+2) Small order, Is Member  (orderTotal = 30, distanceKm = 7, isMember = true)
 Order: 30 GEL | Distance: 7 Km
 Delivery Fee: 0 GEL | Total to pay: 30 GEL
 
